@@ -5,6 +5,11 @@
 > 仓库里的 HTML 是源码，直接点开 papers/ 下的文件看到的是代码；
 > 请访问上面的 GitHub Pages 地址查看渲染好的检索站点。
 
+**PDF 下载（LaTeX 电子化版）：**
+
+- [2027届高三年级12月七校联合学业质量评价 数学（PDF，6页）](https://raw.githubusercontent.com/gz51024/math-qbank-2026/main/latex/2027%E5%B1%8A%E4%B8%83%E6%A0%A112%E6%9C%88%E8%81%94%E8%80%83.pdf)
+  - 逐题 LaTeX 转录，公式清晰可复制；[在线浏览 HTML 版](https://gz51024.github.io/math-qbank-2026/latex/2027%E5%B1%8A%E4%B8%83%E6%A0%A112%E6%9C%88%E8%81%94%E8%80%83.html)
+
 ## 内容规模
 
 - 共 **996 份试卷、约 2 万道题**
