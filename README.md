@@ -9,6 +9,10 @@
 
 - [2027届高三年级12月七校联合学业质量评价 数学（PDF，6页）](https://raw.githubusercontent.com/gz51024/math-qbank-2026/main/latex/2027%E5%B1%8A%E4%B8%83%E6%A0%A112%E6%9C%88%E8%81%94%E8%80%83.pdf)
   - 逐题 LaTeX 转录，公式清晰可复制；[在线浏览 HTML 版](https://gz51024.github.io/math-qbank-2026/latex/2027%E5%B1%8A%E4%B8%83%E6%A0%A112%E6%9C%88%E8%81%94%E8%80%83.html)
+- [2026--2027学年第一学期12月调研考试 数学·南京七校（PDF，5页）](https://raw.githubusercontent.com/gz51024/math-qbank-2026/main/latex/2027%E5%B1%8A%E5%8D%97%E4%BA%AC%E4%B8%83%E6%A0%A112%E6%9C%88%E8%B0%83%E7%A0%94.pdf)
+  - 逐题 LaTeX 转录，公式清晰可复制；[在线浏览 HTML 版](https://gz51024.github.io/math-qbank-2026/latex/2027%E5%B1%8A%E5%8D%97%E4%BA%AC%E4%B8%83%E6%A0%A112%E6%9C%88%E8%B0%83%E7%A0%94.html)
+- [2026--2027学年度高三年级第一学期教学质量调研(二) 数学·如皋（PDF，5页）](https://raw.githubusercontent.com/gz51024/math-qbank-2026/main/latex/2027%E5%B1%8A%E5%A6%82%E4%BB%98%E6%95%99%E5%AD%A6%E8%B4%A8%E9%87%8F%E8%B0%83%E7%A0%94%E4%BA%8C.pdf)
+  - 逐题 LaTeX 转录，公式清晰可复制；[在线浏览 HTML 版](https://gz51024.github.io/math-qbank-2026/latex/2027%E5%B1%8A%E5%A6%82%E4%BB%98%E6%95%99%E5%AD%A6%E8%B4%A8%E9%87%8F%E8%B0%83%E7%A0%94%E4%BA%8C.html)
 
 ## 内容规模
 
